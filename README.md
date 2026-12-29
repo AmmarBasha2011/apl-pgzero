@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pgzero للغة APL
 
 ألعاب مبسطة فوق pygame. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pgzero`.
